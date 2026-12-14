@@ -2,303 +2,196 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ellie Kilgallen</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ellie Kilgallen | Marketing Portfolio</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+    <style>
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+            background-color: #f7f3f5;
+            margin: 0;
+            padding: 40px 20px;
+            color: #333;
+        }
 
-    body {
-      margin: 0;
-      padding: 50px 20px;
-      background: #f7f3f5;
-      font-family: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
-    }
+        .card {
+            background-color: white;
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px;
+            border-radius: 12px;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
 
-    /* TOP SECTION */
-    .card {
-      width: min(1000px, 92vw);
-      margin: 0 auto;
-      background: white;
-      padding: 48px;
-      display: flex;
-      align-items: center;
-      gap: 48px;
-      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
-    }
+        .profile-img {
+            width: 330px;
+            height: 430px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
 
-    .headshot {
-      width: 330px;
-      height: 430px;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-    }
+        .profile-content {
+            flex: 1;
+        }
 
-    .content {
-      flex: 1;
-    }
+        h1 {
+            color: #e88bb1;
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
 
-    h1 {
-      font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
-      margin: 0 0 14px;
-      font-size: clamp(42px, 6vw, 68px);
-      line-height: 1;
-      color: #e88bb1;
-      font-weight: 700;
-    }
+        h2 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e88bb1;
+            padding-bottom: 10px;
+        }
 
-    .line {
-      width: 70px;
-      height: 4px;
-      background: #e88bb1;
-      margin-bottom: 24px;
-    }
+        h3 {
+            color: #e88bb1;
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
 
-    p {
-      color: #555;
-      font-size: 18px;
-      line-height: 1.6;
-      margin: 0 0 25px;
-    }
+        p {
+            line-height: 1.6;
+            font-size: 17px;
+        }
 
-    /* SKILLS */
-    .skills-title {
-      font-size: 24px;
-      color: #333;
-      text-decoration: underline;
-      margin: 0 0 12px;
-    }
+        .skills {
+            margin-top: 25px;
+        }
 
-    .skills {
-      color: #555;
-      font-size: 16px;
-      line-height: 1.6;
-      margin: 0;
-      padding-left: 22px;
-    }
+        .skills ul {
+            padding-left: 20px;
+            line-height: 1.8;
+        }
 
-    .skills li {
-      margin-bottom: 8px;
-    }
+        .projects, .contact {
+            background-color: white;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
 
-    .skills strong {
-      color: #333;
-    }
+        .project-link, .contact a {
+            color: #e88bb1;
+            text-decoration: none;
+            font-weight: bold;
+        }
 
-    /* PROJECTS SECTION */
-    .projects {
-      width: min(1000px, 92vw);
-      margin: 35px auto 0;
-      background: white;
-      padding: 40px 48px;
-      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
-    }
+        .project-link:hover, .contact a:hover {
+            text-decoration: underline;
+        }
 
-    .projects-title {
-      font-size: 30px;
-      color: #333;
-      text-decoration: underline;
-      margin: 0;
-    }
+        .contact-links {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
 
-    .projects-description {
-      color: #555;
-      font-size: 18px;
-      line-height: 1.6;
-      margin: 20px 0 15px;
-    }
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 12px;
+            }
 
-    .presentation-link {
-      color: #e88bb1;
-      font-size: 18px;
-      text-decoration: none;
-      display: inline-block;
-      margin-bottom: 0;
-    }
+            .card {
+                flex-direction: column;
+                padding: 25px;
+                gap: 20px;
+            }
 
-    .presentation-link:hover {
-      text-decoration: underline;
-    }
+            .profile-img {
+                width: 100%;
+                max-width: 330px;
+                height: auto;
+            }
 
-    /* CONTACT SECTION */
-    .contact {
-      width: min(1000px, 92vw);
-      margin: 35px auto 0;
-      background: white;
-      padding: 40px 48px;
-      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
-    }
+            h1 {
+                font-size: 34px;
+            }
 
-    .contact-title {
-      font-size: 30px;
-      color: #333;
-      text-decoration: underline;
-      margin: 0 0 20px;
-    }
+            .projects, .contact {
+                padding: 28px;
+            }
 
-    .contact-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 25px;
-    }
-
-    .contact-links a {
-      color: #e88bb1;
-      font-size: 18px;
-      text-decoration: none;
-    }
-
-    .contact-links a:hover {
-      text-decoration: underline;
-    }
-
-    /* MOBILE */
-    @media (max-width: 700px) {
-      body {
-        padding: 30px 15px;
-      }
-
-      .card {
-        flex-direction: column;
-        padding: 28px;
-        gap: 28px;
-        text-align: center;
-      }
-
-      .headshot {
-        width: min(100%, 330px);
-        height: auto;
-      }
-
-      .line {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .skills {
-        text-align: left;
-      }
-
-      .projects,
-      .contact {
-        padding: 28px;
-      }
-
-      .contact-links {
-        flex-direction: column;
-        gap: 15px;
-      }
-    }
-  </style>
+            .contact-links {
+                flex-direction: column;
+                gap: 12px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-  <!-- TOP SECTION -->
-  <main class="card">
+    <section class="card">
+        <img src="headshot.jpg" alt="Ellie Kilgallen" class="profile-img">
 
-    <img
-      class="headshot"
-      src="headshot.jpg"
-      alt="Headshot of Ellie Kilgallen"
-    >
+        <div class="profile-content">
+            <h1>Ellie Kilgallen</h1>
 
-    <section class="content">
+            <p>
+                Highly motivated Marketing student with a 3.857 GPA and experience in project management, event promotion, and community engagement.
+            </p>
 
-      <h1>Ellie Kilgallen</h1>
+            <div class="skills">
+                <h2>Skills</h2>
 
-      <div class="line"></div>
+                <ul>
+                    <li><strong>Marketing &amp; Creative:</strong> Social Media Management, Content Creation, Marketing Strategy, Brand Merchandising, Public Relations, Event Marketing, Canva</li>
 
-      <p>
-        Highly motivated Marketing student with a 3.857 GPA and experience
-        in project management, event promotion, and community engagement.
-      </p>
+                    <li><strong>Research &amp; Analytical:</strong> Market Research, Competitive Analysis, Consumer Insights, Data Analysis</li>
 
-      <h2 class="skills-title">Skills</h2>
-
-      <ul class="skills">
-
-        <li>
-          <strong>Marketing &amp; Creative:</strong>
-          Social Media Management, Content Creation, Marketing Strategy,
-          Brand Merchandising, Public Relations, Event Marketing, Canva
-        </li>
-
-        <li>
-          <strong>Research &amp; Analytical:</strong>
-          Market Research, Competitive Analysis, Consumer Insights,
-          Data Analysis
-        </li>
-
-        <li>
-          <strong>Technical:</strong>
-          Microsoft 365 (Excel, PowerPoint) and Google Workspace
-          (Docs, Sheets, Slides)
-        </li>
-
-      </ul>
-
+                    <li><strong>Technical:</strong> Microsoft 365 (Excel, PowerPoint) and Google Workspace (Docs, Sheets, Slides)</li>
+                </ul>
+            </div>
+        </div>
     </section>
 
-  </main>
+    <section class="projects">
+        <h2>Projects</h2>
 
+        <h3>Patria Station Cafe | Independent Marketing Study</h3>
 
-  <!-- PROJECTS SECTION -->
-  <section class="projects">
+        <p>
+            Independent Study: As part of the Rutgers consulting project, I collaborated with two undergraduate students to develop marketing recommendations for Patria Station Cafe, a local small business. I conducted industry and market research to identify consumer trends, evaluate competitive positioning, and uncover growth opportunities. Using these findings, our team developed data-driven marketing strategies and presented a comprehensive marketing plan to business leadership. Additionally, I developed social media content strategies aimed at strengthening brand awareness, increasing audience engagement, and supporting customer acquisition.
+        </p>
 
-    <h2 class="projects-title">Projects</h2>
+        <a
+            href="Final%20Presentation%20-%20Patria%20Station%20Cafe%20%20(1).pdf"
+            target="_blank"
+            class="project-link"
+        >
+            View Independent Study Project
+        </a>
+    </section>
 
-    <p class="projects-description">
-      Independent Study: As part of the Rutgers consulting project, I
-      collaborated with two undergraduate students to develop marketing
-      recommendations for Patria Station Cafe, a local small business.
-      I conducted industry and market research to identify consumer
-      trends, evaluate competitive positioning, and uncover growth
-      opportunities. Using these findings, our team developed data-driven
-      marketing strategies and presented a comprehensive marketing plan
-      to business leadership. Additionally, I developed social media
-      content strategies aimed at strengthening brand awareness,
-      increasing audience engagement, and supporting customer acquisition.
-    </p>
+    <section class="contact">
+        <h2>Contact</h2>
 
-    <a
-      class="presentation-link"
-      href="Patria%20Station%20Cafe%20Week%206-%20Monday.pdf"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      View Independent Study Project
-    </a>
+        <p>
+            Feel free to connect with me!
+        </p>
 
-  </section>
+        <div class="contact-links">
+            <a href="https://www.linkedin.com/in/ellie-kilgallen-574b00381/" target="_blank">
+                LinkedIn
+            </a>
 
-
-  <!-- CONTACT SECTION -->
-  <section class="contact">
-
-    <h2 class="contact-title">Contact</h2>
-
-    <div class="contact-links">
-
-      <a
-        href="https://www.linkedin.com/in/ellie-kilgallen-574b00381/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        LinkedIn
-      </a>
-
-      <a href="mailto:emk235@scarletmail.rutgers.edu">
-        emk235@scarletmail.rutgers.edu
-      </a>
-
-    </div>
-
-  </section>
+            <a href="mailto:emk235@scarletmail.rutgers.edu">
+                Email
+            </a>
+        </div>
+    </section>
 
 </body>
 </html>
