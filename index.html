@@ -124,6 +124,38 @@
       text-decoration: underline;
     }
 
+    /* CONTACT SECTION */
+    .contact {
+      width: min(1000px, 92vw);
+      margin: 35px auto 0;
+      background: white;
+      padding: 40px 48px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
+    }
+
+    .contact-title {
+      font-size: 30px;
+      color: #333;
+      text-decoration: underline;
+      margin: 0 0 20px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .contact-links a {
+      color: #e88bb1;
+      font-size: 18px;
+      text-decoration: none;
+    }
+
+    .contact-links a:hover {
+      text-decoration: underline;
+    }
+
     /* MOBILE */
     @media (max-width: 700px) {
       body {
@@ -151,8 +183,14 @@
         text-align: left;
       }
 
-      .projects {
+      .projects,
+      .contact {
         padding: 28px;
+      }
+
+      .contact-links {
+        flex-direction: column;
+        gap: 15px;
       }
     }
   </style>
@@ -235,6 +273,30 @@
     >
       View Independent Study Project
     </a>
+
+  </section>
+
+
+  <!-- CONTACT SECTION -->
+  <section class="contact">
+
+    <h2 class="contact-title">Contact</h2>
+
+    <div class="contact-links">
+
+      <a
+        href="https://www.linkedin.com/in/ellie-kilgallen-574b00381/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
+
+      <a href="mailto:emk235@scarletmail.rutgers.edu">
+        emk235@scarletmail.rutgers.edu
+      </a>
+
+    </div>
 
   </section>
 
